@@ -1,5 +1,5 @@
 import streamlit as st
-from google import genai
+from google import gen ai
 
 # 1. Mee Gemini API key
 client = genai.Client(
